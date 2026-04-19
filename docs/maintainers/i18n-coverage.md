@@ -2,7 +2,7 @@
 
 This document defines the localization structure for ZeroClaw docs and tracks current coverage.
 
-Last refreshed: **February 21, 2026**.
+Last refreshed: **April 19, 2026**.
 
 ## Canonical Layout
 
